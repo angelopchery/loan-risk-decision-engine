@@ -1,0 +1,102 @@
+{
+  "model_name": "credit_risk_logistic_regression",
+  "model_version": "v1.0",
+  "training_timestamp": "2026-02-04T10:44:42.331584",
+  "dataset": "synthetic_loan_applications_v1.0",
+  "features": {
+    "names": [
+      "credit_score",
+      "debt_to_income_ratio",
+      "delinquencies_2y",
+      "credit_history_length",
+      "employment_years",
+      "log_annual_income",
+      "loan_to_income_ratio"
+    ],
+    "display_names": [
+      "Credit Score",
+      "Debt-to-Income Ratio",
+      "Delinquencies (2 Years)",
+      "Credit History Length (Years)",
+      "Employment Years",
+      "Log(Annual Income)",
+      "Loan-to-Income Ratio"
+    ],
+    "statistics": {
+      "credit_score": {
+        "mean": 686.7006389776358,
+        "std": 72.83747751181014,
+        "min": 540.0,
+        "max": 850.0
+      },
+      "debt_to_income_ratio": {
+        "mean": 0.11297116191436475,
+        "std": 0.10811582803273073,
+        "min": 0.0,
+        "max": 0.4796
+      },
+      "delinquencies_2y": {
+        "mean": 0.23146964856230032,
+        "std": 0.48980670208310984,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "credit_history_length": {
+        "mean": 10.013158448577604,
+        "std": 7.341335219165095,
+        "min": 0.1,
+        "max": 42.7
+      },
+      "employment_years": {
+        "mean": 7.971613418530352,
+        "std": 6.388202670601198,
+        "min": 0.0,
+        "max": 45.9
+      },
+      "log_annual_income": {
+        "mean": 11.158064171443336,
+        "std": 0.6054087680082948,
+        "min": 9.615805480084347,
+        "max": 13.122363377404328
+      },
+      "loan_to_income_ratio": {
+        "mean": 0.24697061701560818,
+        "std": 0.13150051710975633,
+        "min": 0.00957879637634133,
+        "max": 1.064413730740618
+      }
+    }
+  },
+  "hyperparameters": {
+    "penalty": "l2",
+    "C": 0.5,
+    "max_iter": 1000,
+    "solver": "lbfgs",
+    "random_state": 42,
+    "verbose": 0
+  },
+  "coefficients": {
+    "credit_score": -0.5332213665471769,
+    "debt_to_income_ratio": -0.07136092866403419,
+    "delinquencies_2y": 0.2099017771439479,
+    "credit_history_length": -0.05784919247593008,
+    "employment_years": 0.04266488606870892,
+    "log_annual_income": -0.043736850740380126,
+    "loan_to_income_ratio": 0.03503437446521748
+  },
+  "intercept": -2.2971266977275446,
+  "metrics": {
+    "auc_roc": 0.7279365500592809,
+    "brier_score": 0.08916401830039888,
+    "precision": 0.0,
+    "recall": 0.0,
+    "precision_at_10": 0.25,
+    "recall_at_10": 0.23353293413173654,
+    "precision_at_20": 0.25878594249201275,
+    "recall_at_20": 0.48502994011976047,
+    "true_negatives": 1399,
+    "false_positives": 0,
+    "false_negatives": 167,
+    "true_positives": 0
+  }
+}
